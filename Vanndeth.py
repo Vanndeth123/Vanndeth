@@ -1,0 +1,1 @@
+print("Hello my name is \"Chhay Vanndeth\" \t \n Purpose of learning Python \t \n-1.I want to explore something new about programming languages. \t \n-2.I think it's easy for a fresh new programmar. \t \n-3.I want to be a programmar. \t \n From \"IT Step Academy - Python Core\" ")
